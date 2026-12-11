@@ -20,7 +20,7 @@ window.SITE = {
     // Leave "" to hide a link.
     email: "yijentsai76@gmail.com",
     linkedin: "https://www.linkedin.com/in/yi-jen-tsai-938903372/",
-    github: "https://github.com/Melody-boop-gif",
+    github: "https://github.com/yijentsai",
 
     // Resume: a PDF inside assets/resume/ (e.g. "assets/resume/Yi-Jen_Tsai_Resume.pdf")
     // or an online link (Google Drive). Currently the Google Drive link from your Notion page.
@@ -79,8 +79,8 @@ window.SITE = {
     status: "Deployed · ongoing refinements",
     title: "Taiwan Historical Weather Analytics",
     summary: "An interactive app that turns three years of daily temperature and rainfall for 22 cities and counties into season-change signals, year-over-year comparisons and monthly merchandise guidance, so apparel teams can time launches by real weather instead of the calendar.",
-    liveDemo: "https://taiwan-weather-analytics-dfjzsacmihbymrm68nvcnl.streamlit.app",
-    source: "https://github.com/Melody-boop-gif/taiwan-weather-analytics",
+    liveDemo: "https://taiwan-weather-analytics-qkyw7jp4gz2q9zmezsx8ob.streamlit.app",
+    source: "https://github.com/yijentsai/taiwan-weather-analytics",
     stack: ["Python", "pandas", "Plotly", "Streamlit", "REST API"],
     highlights: [
       { value: "22", label: "cities & counties" },
@@ -140,7 +140,7 @@ window.SITE = {
       summary: "KPI dashboard analysing order performance and revenue drivers, built on SQL Server and Tableau.",
       tags: ["SQL Server", "Tableau"],
       image: "assets/images/projects/brazil-ecommerce.jpg",
-      link: "https://github.com/Melody-boop-gif/brazil-ecommerce-sql-analysis",
+      link: "https://github.com/yijentsai/brazil-ecommerce-sql-analysis",
       linkLabel: "View on GitHub",
       details: [
         { label: "Key analysis",
